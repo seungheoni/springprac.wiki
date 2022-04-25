@@ -3,7 +3,6 @@ OCP
 
 DIP
 추상화에 의존해야지 구현체에 의존해서는 안된다.
-의존이란 어떤 클래스를 아는지.
 
 ```
 
@@ -11,4 +10,5 @@ DIP
     private DiscountPolicy discountPolicy = new RateDiscountPolicy();
 
 ```
-![](https://www.notion.so/OCP-DIP-6ef64cd5ec29406abef1e30c0cdde5ca#3a11ed454e9542fbbf34aacae4b1f5de)
+
+https://planet-dew-621.notion.site/OCP-DIP-6ef64cd5ec29406abef1e30c0cdde5ca
