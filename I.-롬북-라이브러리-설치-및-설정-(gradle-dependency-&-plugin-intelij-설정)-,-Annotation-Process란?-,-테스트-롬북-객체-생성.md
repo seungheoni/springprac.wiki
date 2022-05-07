@@ -1,3 +1,5 @@
+자동으로 Getter,Setter를 어노테이션만 있으면 만들어주는 코드를 줄이는데 도와주는 라이브러리다.
+
 - build gradle
 ```gradle
 
