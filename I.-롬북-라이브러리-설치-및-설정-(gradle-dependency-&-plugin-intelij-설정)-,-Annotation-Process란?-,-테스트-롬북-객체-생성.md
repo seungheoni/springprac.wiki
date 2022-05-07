@@ -1,4 +1,11 @@
-자동으로 Getter,Setter를 어노테이션만 있으면 만들어주는 코드를 줄이는데 도와주는 라이브러리다.
+자동으로 Getter,Setter를 어노테이션으로 표기만 해놓으면 자동으로 만들어주는 개발에 도움되는 라이브러리다.
+또한 빈 생성자 주입을 할떄 생략을 도와주는 @RequiredArgsConstructor 가 있다.
+
+<img width="766" alt="image" src="https://user-images.githubusercontent.com/32861341/167241518-48fdaea2-ce9d-4edc-a09f-46f5f104199f.png">
+<img width="858" alt="image" src="https://user-images.githubusercontent.com/32861341/167241426-f6e21e1e-9b55-4efd-95e8-6ee8dcd765e5.png">
+
+
+## 본격적으로 롬북 적용
 
 - build gradle
 ```gradle
