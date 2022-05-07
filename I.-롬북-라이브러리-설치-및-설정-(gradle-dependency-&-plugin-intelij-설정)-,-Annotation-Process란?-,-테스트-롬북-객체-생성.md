@@ -52,9 +52,11 @@ package com.example.dto;
 
 import lombok.Getter;
 import lombok.Setter;
+import lombok.ToString;
 
 @Getter
 @Setter
+@ToString
 public class HelloLombok {
 
     private String name;
@@ -66,10 +68,15 @@ public class HelloLombok {
         helloLombok.setName("test");
         helloLombok.setAge(21);
 
-        System.out.println(helloLombok.getName() + helloLombok.getAge());
+        System.out.println("helloLombok name : " + helloLombok.getName());
+        System.out.println("helloLombok age : " + helloLombok.getAge());
+        System.out.println(helloLombok);
     }
 
 }
 
-
 ```
+
+- 위에 코드 실행 결과 콘솔창
+<img width="825" alt="image" src="https://user-images.githubusercontent.com/32861341/167241709-d6d1c6f2-846b-40f7-8a24-4f95853c3f00.png">
+
