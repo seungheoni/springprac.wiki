@@ -2,6 +2,4 @@
 
 notion과 github wiki를 사용해서 글을 올렸었는데.
 
-나중에 글을 찾아보려고 검색을 할때. github wiki의 기본 검색으로는 컨텐츠 검색까지는 해주지 않는다.
-
-notion에는 기본 검색이 제목뿐만 아니라 내용도 찾아주므로 notion이 좀 더 좋은 거 같아 중후반부터는 노션 외부 링크만을 참조해서 넣었다
+github wiki에 작성을 하고 git clone으로 wiki 파일을 다운로드 하여 notion에다가 import 하는 형식으로 하면 될 거 같다.
