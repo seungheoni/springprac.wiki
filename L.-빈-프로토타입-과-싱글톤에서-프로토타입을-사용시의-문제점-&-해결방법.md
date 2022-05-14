@@ -18,16 +18,15 @@
 
 1. 가장 간단한 방법은 싱글톤 빈이 프로토타입을 사용할 때 마다 스프링 컨테이너에 새로 요청하는 것이다.
 
+2. 의존관계를 외부에서 주입(DI) 받는게 아니라 이렇게 직접 필요한 의존관계를 찾는 것을 Dependency Lookup (DL) 의존관계 조회(탐색) 이라한다.
+이러한 DL만 해주는 ObjectProvider라는 라이브러리를 스프링에서 제공해준다.
+
 ```java
 
  @Scope("singleton")
     @RequiredArgsConstructor
     static class ClientBean {
 
-        /*
-         * 의존관계를 외부에서 주입(DI) 받는게 아니라 이렇게 직접 필요한 의존관계를 찾는 것을 Dependency Lookup (DL) 의존관계 조회(탐색) 이라한다.
-         * 이러한 DL만 해주는 ObjectProvider라는 라이브러리를 스프링에서 제공해준다.
-         */
         private final ObjectProvider<PrototypeBean> protoObjectProvider;
 
         public int logic() {
