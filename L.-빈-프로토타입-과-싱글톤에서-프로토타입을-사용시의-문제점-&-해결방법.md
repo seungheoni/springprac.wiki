@@ -42,3 +42,15 @@
 
 ```
 <img width="629" alt="image" src="https://user-images.githubusercontent.com/32861341/168411641-b134ae3a-4ab2-4c4a-ae8a-7081da63b616.png">
+
+
+### 참고
+자바에서 자바 표준의 Provider 라이브러리를 제공도 해준다. 대신 gradle dependency에 라이브러리를 추가해서 등록해줘야한다.
+
+<img width="648" alt="image" src="https://user-images.githubusercontent.com/32861341/168411761-961143a3-cf95-408a-9467-cf3797bb5c04.png">
+
+
+특징
+- get() 메서드 하나로 기능이 매우 단순하다.
+- 별도의 라이브러리가 필요하다.
+- 자바 표준이므로 스프링이 아닌 다른 컨테이너에서도 사용할 수 있다.
