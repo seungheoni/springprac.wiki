@@ -12,3 +12,30 @@
 <img width="620" alt="image" src="https://user-images.githubusercontent.com/32861341/168411126-521addc5-b807-47a2-98f4-bd0e2ffa9acf.png">
 <img width="652" alt="image" src="https://user-images.githubusercontent.com/32861341/168411142-36e8ca08-518d-45d2-b037-4ee6ee9bb7c3.png">
 
+이러한 문제를 해결하려면 결국 스프링 컨테이너를 다시 불러와서 해당 프로토타입을 가져오는 방법이 있는데 너무 비효율적이다.
+
+### 해결방법
+
+1. 가장 간단한 방법은 싱글톤 빈이 프로토타입을 사용할 때 마다 스프링 컨테이너에 새로 요청하는 것이다.
+
+```java
+
+ @Scope("singleton")
+    @RequiredArgsConstructor
+    static class ClientBean {
+
+        /*
+         * 의존관계를 외부에서 주입(DI) 받는게 아니라 이렇게 직접 필요한 의존관계를 찾는 것을 Dependency Lookup (DL) 의존관계 조회(탐색) 이라한다.
+         * 이러한 DL만 해주는 ObjectProvider라는 라이브러리를 스프링에서 제공해준다.
+         */
+        private final ObjectProvider<PrototypeBean> protoObjectProvider;
+
+        public int logic() {
+
+            PrototypeBean prototypeBean = protoObjectProvider.getObject();
+            prototypeBean.addCount();
+            return prototypeBean.getCount();
+        }
+    }
+
+```
